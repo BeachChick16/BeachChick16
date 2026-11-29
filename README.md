@@ -1,7 +1,7 @@
 <div align="center"><img width="544" height="277" alt="Screenshot 2026-10-31 at 6 22 42 PM" src="https://github.com/user-attachments/assets/2791bb48-2447-4add-a514-350b0bf4fe7e" />
 
 
-Hoᥕdყ hoᥕdყ, mყ ᥣovᥱᥣιᥱs!!! Wᥱᥣᥴomᥱ to mყ Gιthᥙb ᥲᥒd/or Rᥱᥲdmᥱ!! I ᥲm Chᥙᥙ, I may also go bყ Hᥲᥣo o Roᥙgᥱ. I do ᥒot mιᥒd ᥲᥒყ tყρᥱ of ρroᥒoᥙᥒs ყoᥙ ᥙsᥱ oᥒ mᥱ, thᥲt's ᥕhყ I hᥲvᥱ "Aᥒყ/Aᥣᥣ" oᥒ mყ bιo! 
+Hoᥕdყ hoᥕdყ, mყ ᥣovᥱᥣιᥱs!!! Wᥱᥣᥴomᥱ to mყ Gιthᥙb ᥲᥒd/or Rᥱᥲdmᥱ!! I ᥲm Chᥙᥙ, I may also go bყ Hᥲᥣo o Shᥲdoᥕ/Shᥲds. I do ᥒot mιᥒd ᥲᥒყ tყρᥱ of ρroᥒoᥙᥒs ყoᥙ ᥙsᥱ oᥒ mᥱ, thᥲt's ᥕhყ I hᥲvᥱ "Aᥒყ/Aᥣᥣ" oᥒ mყ bιo! 
 
 <img width="239" height="29" alt="image" src="https://github.com/user-attachments/assets/14f2d8b8-98fe-4b05-a68f-c0aa64d55786" />
 
