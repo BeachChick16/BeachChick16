@@ -1,8 +1,3 @@
-<div align="center">
-
-  [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=F7F7F7&width=435&lines=Mu%C3%B1equito+de+trapo%2C+tu+eres+para+mi;El+regalo+mas+bonito+de+mi+vida;El+amor+que+ha+despertado+mi+alegr%C3%ADa)](https://git.io/typing-svg)
-
-
 
 <div align="center"><img width="544" height="277" alt="Screenshot 2026-10-31 at 6 22 42 PM" src="https://github.com/user-attachments/assets/2791bb48-2447-4add-a514-350b0bf4fe7e" />
 
